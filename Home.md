@@ -1,1 +1,1 @@
-Welcome to the event-diary wiki!
+Welcome to the event-diary wiki
